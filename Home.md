@@ -1,0 +1,1 @@
+[AGDISTIS wiki](https://github.com/dice-group/AGDISTIS/wiki)
